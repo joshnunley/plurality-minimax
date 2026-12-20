@@ -1,0 +1,5 @@
+3 36 {'profiles': 72, 'mixed': 168, 'remaining': 1860}
+4 30 {'profiles': 132, 'mixed': 2738, 'remaining': 42270, 'negative_mixed': 56}
+5 22 {'profiles': 176, 'mixed': 4224, 'remaining': 58714, 'negative_mixed': 98}
+6 17 {'profiles': 210, 'mixed': 5032, 'remaining': 65128, 'negative_mixed': 128}
+7 13 {'profiles': 236, 'mixed': 5420, 'remaining': 67356, 'negative_mixed': 138}

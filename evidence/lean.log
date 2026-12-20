@@ -1,0 +1,1610 @@
+
+Checking VoteModel.lean
+'Votes.reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.benchmark' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteCounts.lean
+'Votes.advantage_eq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.cutoff_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteShort.lean
+'Votes.one_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.two_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteTriple.lean
+'Votes.three_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VotePerm.lean
+'Votes.exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.risk_label' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteScore.lean
+'Votes.score_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteBayes.lean
+'Votes.bayes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.lead_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.minimax_of_leading' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.full_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteMax.lean
+'Votes.worst_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.minimax_of_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteLead.lean
+'Votes.mass_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.response_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteNecessary.lean
+'Votes.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.impossible_below' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.plurality_fails_above' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteNoise.lean
+'Votes.channel_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.risk_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.above' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteCertificate.lean
+'Votes.det_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteVariance.lean
+'Votes.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.two' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteRivals.lean
+'Votes.equal_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.exact_value_of_equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteTiny.lean
+'Votes.short_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.one_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.two_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteGap.lean
+'Votes.trial_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.uniform_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VotePath.lean
+'Votes.stationary_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteTransfer.lean
+'Votes.leading_necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteMarked.lean
+'Votes.derivative_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteTies.lean
+'Votes.own_vote' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.stronger_rival' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VotePaired.lean
+'Votes.win_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.added_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteStrict.lean
+'Votes.added_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.transfers' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteOrder.lean
+'Votes.win_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteMiddle.lean
+'Votes.tied_direction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.middle_direction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.middle_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteHazard.lean
+'Votes.must_lead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.hazard_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteFace.lean
+'Votes.Small.welfare_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteObjective.lean
+'Votes.Small.best_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteDelta.lean
+'Votes.Small.zero_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteSmallest.lean
+'Votes.Small.smallest_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteSmallWin.lean
+'Votes.Small.face_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VotePivots.lean
+'Votes.pivot_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.pivot_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteReduction.lean
+'Votes.cross_to_middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.finite_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteBridge.lean
+'Votes.Small.from_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.certified_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteFinite.lean
+'Votes.cutoff_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.finite_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteRay.lean
+'Votes.Ray.formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Ray.fail_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteRayLog.lean
+'Votes.Ray.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Ray.exact_tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteRayValue.lean
+'Votes.Ray.unique_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Ray.exact_below' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Ray.decision' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteFactor.lean
+'Votes.Rival.shape_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Rival.shape_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteRivalProjection.lean
+'Votes.Rival.compress' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteRivalCov.lean
+'Votes.Rival.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteFourCounts.lean
+'Votes.Four.inserted' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteMoments.lean
+'Votes.Poll.mean_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteFourth.lean
+'Votes.Poll.err_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Poll.fourth_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteFourMarked.lean
+'Votes.Four.mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteControl.lean
+'Votes.Poll.selected_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteFourLaw.lean
+'Votes.Four.four_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Four.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteCompression.lean
+'Votes.Rival.four_ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Rival.win4_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteRivalWeak.lean
+'Votes.Rival.four_weak_risk' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteSecant.lean
+'Votes.Rival.upper_trial' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteShortExclusion.lean
+'Votes.Rival.exclusion3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Rival.exclusion4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Rival.cut4' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteBinary.lean
+'Votes.Binary.swing_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteBinaryPower.lean
+'Votes.Binary.influence_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteBinaryDerivative.lean
+'Votes.Binary.response_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteBinaryShape.lean
+'Votes.Binary.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Binary.linear_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteBinaryLoss.lean
+'Votes.Binary.loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteBinaryDecision.lean
+'Votes.Binary.exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteShortDecision.lean
+'Votes.Rival.exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Rival.worst_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteOverlap.lean
+'Votes.Comparison.tensor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Comparison.testing_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteSwapBounds.lean
+'Votes.sharp_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.swap_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteTwoTrial.lean
+'Votes.Poll.universal_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteSmallShares.lean
+'Votes.must_be_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.field_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteSampleScale.lean
+'Votes.Poll.scale_guarantee' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteResponse.lean
+'Votes.reported_equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.reported_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.randomized_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.unknown_noise' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteDecision.lean
+'Votes.all_unseen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Rival.exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Poll.scale_guarantee' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.field_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.short_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.uniform_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteFlow.lean
+'Votes.Phase.flow' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteRate.lean
+'Votes.Phase.total_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.pure_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteAscent.lean
+'Votes.Phase.compare_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteRaise.lean
+'Votes.Phase.Raise.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Raise.pivot_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteRatio.lean
+'Votes.Phase.pair_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteCompare.lean
+'Votes.Phase.middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteTopPair.lean
+'Votes.Phase.strict_leader' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.no_positive_leader' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VotePhase.lean
+'Votes.Phase.initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.decision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteTrace.lean
+'Votes.Phase.channel_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteFaceTrace.lean
+'Votes.Phase.uniform_face' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteFaceDomain.lean
+'Votes.Phase.flatten_adm' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteExtremal.lean
+'Votes.Phase.from_local_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteMixed.lean
+'Votes.Phase.bend_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.partial_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteWeight.lean
+'Votes.Phase.local_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteColumns.lean
+'Votes.Phase.column_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteTieBound.lean
+'Votes.Phase.twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteColumnSum.lean
+'Votes.Phase.columns_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteFront.lean
+'Votes.Phase.tied_credit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.double_front' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VotePairPay.lean
+'Votes.Phase.all_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteMinimum.lean
+'Votes.Phase.flatten_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.two_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteTopRelaxed.lean
+'Votes.Phase.ratio_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteCutoff.lean
+'Votes.Phase.initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.pivot_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.rule_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.cutoff_from_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteMinor.lean
+'Votes.Caps.minor' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteConvolve.lean
+'Votes.Caps.Shape.convolve' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteBox.lean
+'Votes.Caps.box_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteLid.lean
+'Votes.Caps.box_below' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteRegular.lean
+'Votes.Caps.Lower.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteMarginal.lean
+'Votes.Caps.marginal' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteJump.lean
+'Votes.Caps.jump_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteStack.lean
+'Votes.Caps.ways_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Caps.ways_perm' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteCaps.lean
+'Votes.Caps.ways_jump' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteAverage.lean
+'Votes.Caps.avg_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteMixture.lean
+'Votes.Caps.backward_mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VotePriority.lean
+'Votes.Caps.forward_mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteCoefficients.lean
+'Votes.Caps.forward_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Caps.backward_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteSeries.lean
+'Votes.Caps.event_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteKernel.lean
+'Votes.Caps.times_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteMultinomial.lean
+'Votes.Caps.multinomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteExtend.lean
+'Votes.Caps.pin_head' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Caps.extended_ways' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VotePriorityLaw.lean
+'Votes.Caps.plurality_avg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Caps.priority_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteSplit.lean
+'Votes.Caps.harm_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteMarkPair.lean
+'Votes.Caps.raw_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteRowLaw.lean
+'Votes.Caps.tie_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Caps.join_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteReversal.lean
+'Votes.Caps.overturn_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Caps.reversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteTwoInputs.lean
+'Votes.Phase.after_reversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteFall.lean
+'Votes.Caps.fall_slide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Caps.fall_dominant' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteTable.lean
+'Votes.Caps.tab_far' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteOne.lean
+'Votes.Caps.tab_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteDeficits.lean
+'Votes.Caps.table_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteTabulate.lean
+'Votes.Caps.tables_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteCombo.lean
+'Votes.Caps.combo_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteScan.lean
+'Votes.Caps.ways_scan' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteTilt.lean
+'Votes.Caps.score_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteChallenger.lean
+'Votes.Caps.challenger' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteIncumbentTest.lean
+'Votes.Phase.after_challenger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.below_from_incumbent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.two_obligations' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteTiltBox.lean
+'Votes.Caps.box_tilted' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteSingle.lean
+'Votes.Caps.single_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteEqual.lean
+'Votes.Caps.equal_mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteSquare.lean
+'Votes.Caps.square_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VotePositive.lean
+'Votes.Caps.PolyNN.ways_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteMomentsNN.lean
+'Votes.Caps.estimates' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteTriangle.lean
+'Votes.Caps.triangle_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteMixedCost.lean
+'Votes.Caps.two_sides' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteMixedAvg.lean
+'Votes.Caps.mixcost_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Caps.mixpay_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteMixedBound.lean
+'Votes.Caps.mixed_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Caps.mixed_equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteBoxes.lean
+'Votes.Caps.Boxes.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Caps.Boxes.same' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteCredit.lean
+'Votes.Caps.Boxes.mixed_credit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Caps.Boxes.reserve_credit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteBudget.lean
+'Votes.Caps.step_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Caps.step_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Caps.step_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteBudgetCases.lean
+'Votes.Caps.flat_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Caps.step_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteFactorSteps.lean
+'Votes.Caps.fall_two_less' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Caps.fall_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteGroup.lean
+'Votes.Caps.Group.nextC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Caps.Group.nextJ' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteCovers.lean
+'Votes.Caps.Group.covers_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VotePrevious.lean
+'Votes.Caps.Boxes.prev_mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Caps.Boxes.high_reserve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Caps.Boxes.prev_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteGaps.lean
+'Votes.Caps.Boxes.mixed_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteOrdinary.lean
+'Votes.Caps.Boxes.same_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteGapSigns.lean
+'Votes.Caps.Boxes.hit_join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Caps.Boxes.join_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteReserve.lean
+'Votes.Caps.Boxes.reserve_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteScale.lean
+'Votes.Caps.scale_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Caps.Group.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteCarry.lean
+'Votes.Caps.Boxes.pay_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteTelescope.lean
+'Votes.Caps.Boxes.total_grouped' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteHeld.lean
+'Votes.Caps.Boxes.stash_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Caps.Boxes.stash_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteFold.lean
+'Votes.Caps.triangle_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Caps.triangle_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteOrdered.lean
+'Votes.Caps.Boxes.pair_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Caps.Boxes.block_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteBlockBound.lean
+'Votes.Caps.Boxes.block_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteRegroup.lean
+'Votes.Caps.Boxes.det_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteValueDeriv.lean
+'Votes.Caps.Boxes.value_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteValueMono.lean
+'Votes.Caps.Boxes.value_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteScoreParts.lean
+'Votes.Caps.Boxes.score_parts' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteIncumbentEvent.lean
+'Votes.Caps.Boxes.incumbent_event' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteIncumbent.lean
+'Votes.Caps.incumbent' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteBelow.lean
+'Votes.Phase.pivots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.middle_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.below' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.through_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.cutoff_from_leader' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VotePackLoss.lean
+'Votes.Phase.Pack.mixed_nonpos' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VotePackOrder.lean
+'Votes.Phase.Pack.changes' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VotePackTransfer.lean
+'Votes.Phase.Pack.push_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VotePackStep.lean
+'Votes.Phase.Pack.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VotePack.lean
+'Votes.Phase.Pack.concentrate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Pack.cutoff_from_packed' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteForce.lean
+'Votes.Phase.Force.mix_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteForceDerivative.lean
+'Votes.Phase.Force.mix_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteForceMix.lean
+'Votes.Phase.Force.mix_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteForceTie.lean
+'Votes.Phase.Force.from_tied' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteForceMarks.lean
+'Votes.Phase.Force.marked_position' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteForceGain.lean
+'Votes.Phase.Force.gain_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteForcePeak.lean
+'Votes.Phase.Force.peak_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteForceWin.lean
+'Votes.Phase.Force.win_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteForcePrize.lean
+'Votes.Phase.Force.flat_prize' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteForceFlat.lean
+'Votes.Phase.Force.check_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Force.check_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteForceTests.lean
+'Votes.Phase.Force.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Force.cutoff_from_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteTableSum.lean
+'Votes.Phase.Table.by_entries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Table.score_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteTablePower.lean
+'Votes.Phase.Table.power_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Table.kernel_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteTableMoment.lean
+'Votes.Phase.Table.boxAvg_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteTableOuter.lean
+'Votes.Phase.Table.outer_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteTableEntry.lean
+'Votes.Phase.Table.entry_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteTableRun.lean
+'Votes.Phase.Table.v_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Table.diff_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteTableBase.lean
+'Votes.Phase.Table.base_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteTablePick.lean
+'Votes.Phase.Table.pick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Table.sum_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteTableTest.lean
+'Votes.Phase.Table.tested' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteTableScalar.lean
+'Votes.Phase.Table.packed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Table.cutoff_from_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteTableShift.lean
+'Votes.Phase.Table.v_nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Table.outer_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Table.outer_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteTableCore.lean
+'Votes.Phase.Table.adjacent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Table.cutoff_from_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteCovTrace.lean
+'Votes.Phase.Force.trace_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Force.trace_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteCovLaw.lean
+'Votes.Phase.Force.weighted_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Force.change_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteCovariance.lean
+'Votes.Phase.Force.covariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteCovCut.lean
+'Votes.Phase.Force.cutoff_from_reduced' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteDrop.lean
+'Votes.Phase.Force.max_subsample' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteSubsample.lean
+'Votes.Phase.Force.cutoff_subsample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Force.scale_tie' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteCollapse.lean
+'Votes.Phase.Force.collapse' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteBlock.lean
+'Votes.Phase.Force.block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Force.compare_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteBoost.lean
+'Votes.Phase.Force.weaken' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Force.boost_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteKept.lean
+'Votes.Phase.Force.tilted_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteOdds.lean
+'Votes.Phase.Force.score_odds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Force.reduced_from_odds' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteOrientation.lean
+'Votes.Phase.Force.odds_of_orientation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Force.cutoff_from_orientation' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteSparsePeak.lean
+'Votes.Phase.Sparse.peak_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteSparseFirst.lean
+'Votes.Phase.Sparse.first_compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteSparseSwap.lean
+'Votes.Phase.Sparse.swap_avg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.count_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteSparseVariation.lean
+'Votes.Phase.Sparse.variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteSparseWins.lean
+'Votes.Phase.Sparse.gain_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteSparseEnvelope.lean
+'Votes.Phase.Sparse.ticket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.expected_ticket' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteSparseOwn.lean
+'Votes.Phase.Sparse.own_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.reward_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteSparseImpact.lean
+'Votes.Phase.Sparse.impact_avg' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteSparseDerivative.lean
+'Votes.Phase.Sparse.derivative_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteSparseStationary.lean
+'Votes.Phase.Sparse.flatten' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteSparse.lean
+'Votes.Phase.Sparse.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.large_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteWidePeak.lean
+'Votes.Phase.Sparse.peak_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteWideDouble.lean
+'Votes.Phase.Sparse.marked_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteWideFlow.lean
+'Votes.Phase.Sparse.flow_avg' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteWideIncrement.lean
+'Votes.Phase.Sparse.pair_increment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteWideTrial.lean
+'Votes.Phase.Sparse.improving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.price' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteWideRange.lean
+'Votes.Phase.Sparse.small_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.wide_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteWide.lean
+'Votes.Phase.Sparse.cutoff_falls' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.high_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteBallotCredit.lean
+'Votes.Phase.Sparse.credit_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteCreditMark.lean
+'Votes.Phase.Sparse.every_winner' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteRelative.lean
+'Votes.Phase.Sparse.relative_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.relative_forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteBenchmarkResponse.lean
+'Votes.Phase.Sparse.benchmark_share' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.benchmark_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteSelectionShortfall.lean
+'Votes.Phase.Sparse.mean_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.probability_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VotePeakTangent.lean
+'Votes.Phase.Sparse.tangent_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.cutoff_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteForcedPrice.lean
+'Votes.Phase.Sparse.price_compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.forced_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.large_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteLostWeight.lean
+'Votes.Phase.Sparse.loss_lb' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteLostSmall.lean
+'Votes.Phase.Sparse.lost_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.residual_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteWindow.lean
+'Votes.Phase.Sparse.window_or' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.window_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.window_of_odds' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VotePriceIncrement.lean
+'Votes.Phase.Sparse.pair_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VotePricePolynomial.lean
+'Votes.Phase.Sparse.raise_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.sharp_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VotePriceBootstrap.lean
+'Votes.Phase.Sparse.price_bootstrap' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteHalfTurn.lean
+'Votes.Phase.Sparse.half_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.charge_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteLeaderChange.lean
+'Votes.Phase.Sparse.charge_avg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.leader_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteSecondShare.lean
+'Votes.Phase.Sparse.strong_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.own_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteRivalPressure.lean
+'Votes.Phase.Sparse.lower_pressure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.sharp_flatten' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteThreeQuarters.lean
+'Votes.Phase.Sparse.quarter_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.three_quarters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.short_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteCollisionGain.lean
+'Votes.Phase.Sparse.raise_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.linear_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteLinearBootstrap.lean
+'Votes.Phase.Sparse.linear_boot' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteChangeCap.lean
+'Votes.Phase.Sparse.leader_change_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.strong_gap_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteFivePressure.lean
+'Votes.Phase.Sparse.lower_pressure_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.flatten_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteFiveSevenths.lean
+'Votes.Phase.Sparse.sevenths_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.five_sevenths' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteNoMatch.lean
+'Votes.Phase.Sparse.fresh_prob' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VotePeakExcess.lean
+'Votes.Phase.Sparse.excess_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteDistinctTaylor.lean
+'Votes.Phase.Sparse.clean_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteSquareField.lean
+'Votes.Phase.Sparse.expected_peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.square_odds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.square_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteResidualCharge.lean
+'Votes.Phase.Sparse.regular_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.fraction_paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteLinearCharge.lean
+'Votes.Phase.Sparse.linear_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteChargeMix.lean
+'Votes.Phase.Sparse.charged_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteChargeCriterion.lean
+'Votes.Phase.Sparse.charge_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.paid_by_lead' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteTieCriterion.lean
+'Votes.Phase.Sparse.cutoff_from_ties' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteResidualSize.lean
+'Votes.Phase.Sparse.budget_of_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.only_large_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.residual_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VotePrefixWeights.lean
+'Votes.Phase.Sparse.prefix_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.sample_tilt' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VotePrefixTest.lean
+'Votes.Phase.Sparse.word_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.prefix_enough' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VotePrefixFace.lean
+'Votes.Phase.Sparse.fit_mask' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VotePrefixCutoff.lean
+'Votes.Phase.Sparse.cutoff_from_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VotePrefixEnd.lean
+'Votes.Phase.Sparse.prescribed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.enough_from_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.end_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VotePrefixTail.lean
+'Votes.Phase.Sparse.charge_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.high_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VotePrefixDeletion.lean
+'Votes.Phase.Sparse.deletion' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VotePrefixShort.lean
+'Votes.Phase.Sparse.short_suffices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.cutoff_from_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteAtomSpread.lean
+'Votes.Phase.Sparse.atom_spread' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteAtomSplit.lean
+'Votes.Phase.Sparse.split_algebra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.split_protect' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteAtomSides.lean
+'Votes.Phase.Sparse.split_spread' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteAtomMargin.lean
+'Votes.Phase.Sparse.high_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.low_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteAtomControl.lean
+'Votes.Phase.Sparse.win_spread' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.enough_from_spread' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteAtomCriterion.lean
+'Votes.Phase.Sparse.cutoff_from_spread' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.cap_scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteAtomChain.lean
+'Votes.Phase.Sparse.order_mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteAtomEvent.lean
+'Votes.Phase.Sparse.unique_event' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteAtomLaw.lean
+'Votes.Phase.Sparse.rival_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteAtomNames.lean
+'Votes.Phase.Sparse.margin_combine' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteAtomRegular.lean
+'Votes.Phase.Sparse.live_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.live_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteAtomBin.lean
+'Votes.Phase.Sparse.bin_spread' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.cutoff_from_binomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteAtomFourier.lean
+'Votes.Phase.Sparse.binWave_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteAtomFactor.lean
+'Votes.Phase.Sparse.binWave_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.step_wave_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.binWave_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteAtomKernel.lean
+'Votes.Phase.Sparse.kernel_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteAtomEstimate.lean
+'Votes.Phase.Sparse.bin_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.kernel_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.atom_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteAtomBernoulli.lean
+'Votes.Phase.Sparse.binomial_atom' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteAtomScalar.lean
+'Votes.Phase.Sparse.scalar_nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.sample_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteAtomWide.lean
+'Votes.Phase.Sparse.wide_binomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.forced_wide' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteAtomWindow.lean
+'Votes.Phase.Sparse.narrow_or_paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.cutoff_from_narrow' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteKernelRec.lean
+'Votes.Phase.Sparse.kernel_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteKernelFour.lean
+'Votes.Phase.Sparse.period_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.fourth_period_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteAtomFortySeven.lean
+'Votes.Phase.Sparse.exp_kern' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.binomial_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteAtomFourScale.lean
+'Votes.Phase.Sparse.four_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.four_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteAtomFour.lean
+'Votes.Phase.Sparse.regular_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.four_binomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.four_paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteAtomThreeCases.lean
+'Votes.Phase.Sparse.only_two_or_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.cutoff_from_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteSupportLift.lean
+'Votes.Phase.Sparse.lift_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.lift_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteSupportSlope.lean
+'Votes.Phase.Sparse.tied_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.tied_subfield' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteBinaryIntegral.lean
+'Votes.Phase.Sparse.moment2_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.slope_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteBinaryWallis.lean
+'Votes.Phase.Sparse.moment2_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.binary_wallis' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteBinaryScale.lean
+'Votes.Phase.Sparse.tied_binary_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.effective_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.need_at_n' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteKernelNumerator.lean
+'Votes.Phase.Sparse.kernel_num' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteKernelTenth.lean
+'Votes.Phase.Sparse.period_ten' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.tenth_period_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteAtomThreeScale.lean
+'Votes.Phase.Sparse.binomial_tenth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.three_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteAtomThree.lean
+'Votes.Phase.Sparse.three_binomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.cutoff_from_two_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteGapWave.lean
+'Votes.Phase.Sparse.gapWave_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.gap_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteGapProduct.lean
+'Votes.Phase.Sparse.gap_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.gap_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteGapShift.lean
+'Votes.Phase.Sparse.shifted_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.gap_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteGapEstimate.lean
+'Votes.Phase.Sparse.gap_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteGapScalar.lean
+'Votes.Phase.Sparse.gap_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteGapFinish.lean
+'Votes.Phase.Sparse.two_spread' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.cutoff_from_unforced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.cutoff_from_tied' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteTieEmbed.lean
+'Votes.Phase.Sparse.ordinary_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.lift_ordinary' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteTieAdjacent.lean
+'Votes.Phase.Sparse.ordinary_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.adjacent_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteTieDiscard.lean
+'Votes.Phase.Sparse.discard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.profile_down' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.tied_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteTieReduce.lean
+'Votes.Phase.Sparse.tied_from_weak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.cutoff_from_weak' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteTieWord.lean
+'Votes.Phase.Sparse.tie_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteTieAbel.lean
+'Votes.Phase.Sparse.weak_from_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.cutoff_from_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteTieLabels.lean
+'Votes.Phase.Sparse.gap_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.reg_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteTiePrize.lean
+'Votes.Phase.Sparse.reg_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.prize_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteTiePrefixes.lean
+'Votes.Phase.Sparse.all_tie_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.prefix_from_prize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.prefix_from_tails' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteTieMarked.lean
+'Votes.Phase.Sparse.mark_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.no_exception' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.slice_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteTieRest.lean
+'Votes.Phase.Sparse.joinCounts_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.net_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteTieLow.lean
+'Votes.Phase.Sparse.low_prize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.uniform_excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteTieLowSum.lean
+'Votes.Phase.Sparse.low_slice_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.low_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteTieRegion.lean
+'Votes.Phase.Sparse.net_low_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.count_region' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.cutoff_from_region' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteRunnerWeight.lean
+'Votes.Phase.Sparse.extra_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.extra_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteRunnerInsert.lean
+'Votes.Phase.Sparse.extra_insert_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.extra_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteRunnerOrder.lean
+'Votes.Phase.Sparse.rank_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.drop_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteRunnerStep.lean
+'Votes.Phase.Sparse.extraMass_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.runner_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteRunnerChain.lean
+'Votes.Phase.Sparse.runner_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteRunnerTail.lean
+'Votes.Phase.Sparse.weighted_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.runner_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteRunnerSplit.lean
+'Votes.Phase.Sparse.slice_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.uniform_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.net_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteRunnerSums.lean
+'Votes.Phase.Sparse.net_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.net_tail_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.base_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteRunnerBounds.lean
+'Votes.Phase.Sparse.sample_count_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.rival_count_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.tail_algebra' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteRunnerCompare.lean
+'Votes.Phase.Sparse.runner_suffices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.runner_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteRunnerBinomial.lean
+'Votes.Phase.Sparse.adjacent_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.binom_flow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.votes_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteRunnerBoundary.lean
+'Votes.Phase.Sparse.votes_above' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.tail_flow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.bound_from_crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteRunnerWords.lean
+'Votes.Phase.Sparse.slice_mass_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.slice_mass_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.slice_rival' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+
+Checking VoteRunnerPeak.lean
+'Votes.Phase.Sparse.win_function' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.rival_mass_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.rival_mass_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteRunnerLosing.lean
+'Votes.Phase.Sparse.opp_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.opp_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.opp_whole' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteRunnerMargin.lean
+'Votes.Phase.Sparse.topGap_nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.gap_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.opp_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteRunnerMean.lean
+'Votes.Phase.Sparse.opponent_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.opponent_excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.gap_discount' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteRunnerNormal.lean
+'Votes.Phase.Sparse.mass_above' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.peak_above' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.atom_erase' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteRunnerFinish.lean
+'Votes.Phase.Sparse.crossing_of_compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.compare_suffices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.cutoff_from_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteCapCovariance.lean
+'Votes.Phase.Sparse.disjoint_covariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.count_covariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteCapProduct.lean
+'Votes.Phase.Sparse.cap_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.no_more' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.countTail_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteCapMaximum.lean
+'Votes.Phase.Sparse.count_tail_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.caps_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.maximum_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteCapMoment.lean
+'Votes.Phase.Sparse.quadratic_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.peak_tail_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteCapIndividual.lean
+'Votes.Phase.Sparse.single_tail_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.max_over' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteCapUpper.lean
+'Votes.Phase.Sparse.average_over_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.quadratic_peak_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteCapSmall.lean
+'Votes.Phase.Sparse.small_tail_arithmetic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.small_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteCapCriterion.lean
+'Votes.Phase.Sparse.tail_from_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.cutoff_from_tail_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteCapFar.lean
+'Votes.Phase.Sparse.far_pay_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.far_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteCapDominance.lean
+'Votes.Phase.Sparse.far_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.far_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteCapFinish.lean
+'Votes.Phase.Sparse.far_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.cutoff_from_field_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteFarMoment.lean
+'Votes.Phase.Sparse.generating_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.atom_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.three_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteFarAutomatic.lean
+'Votes.Phase.Sparse.far_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.far_globally' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.automatic_far' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteFarFirst.lean
+'Votes.Phase.Sparse.first_above' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.wide_small_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteTailPolynomial.lean
+'Votes.Phase.Sparse.bin_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.sum_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteTailDerivative.lean
+'Votes.Phase.Sparse.bin_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.upper_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteTailReflect.lean
+'Votes.Phase.Sparse.bin_reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.bin_reflect_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteTailSymmetry.lean
+'Votes.Phase.Sparse.upper_opposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.upper_minus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.bin_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteTailMedian.lean
+'Votes.Phase.Sparse.upper_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.count_median' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteTailWide.lean
+'Votes.Phase.Sparse.ample_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.wide_middle_numeric' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteTailMiddle.lean
+'Votes.Phase.Sparse.ample_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.wide_tail_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteTailAtom.lean
+'Votes.Phase.Sparse.atom_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.atom_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteTailMode.lean
+'Votes.Phase.Sparse.atom_sides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.atom_at_mode' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteTailTwo.lean
+'Votes.Phase.Sparse.one_ballot_for' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.two_ballots_for' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.two_ballot_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteTailExp.lean
+'Votes.Phase.Sparse.exp_improvement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.double_field_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteTailPropagation.lean
+'Votes.Phase.Sparse.atom_28' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.dense_wide_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteTailSparse.lean
+'Votes.Phase.Sparse.atom_20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.atom_quarter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.sparse_high_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteTailPair.lean
+'Votes.Phase.Sparse.sparse_nonhits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.pair_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteTailSparseCount.lean
+'Votes.Phase.Sparse.sparse_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.sparse_prob_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteTailSparsePair.lean
+'Votes.Phase.Sparse.sparse_discount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.sparse_pair_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteTailWideFinish.lean
+'Votes.Phase.Sparse.wide_field_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.cutoff_from_wide_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteFieldErase.lean
+'Votes.Phase.Sparse.erased_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.erased_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteFieldSlice.lean
+'Votes.Phase.Sparse.erased_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.countAtom_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.field_slices' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteFieldRestore.lean
+'Votes.Phase.Sparse.restoration_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.restoration_nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.field_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteFieldLeader.lean
+'Votes.Phase.Sparse.peak_add_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.extra_nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.field_increment' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteFieldWeights.lean
+'Votes.Phase.Sparse.atom_survival_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.restoration_ties' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteFieldMark.lean
+'Votes.Phase.Sparse.leader_mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.opp_add_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.gap_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteFieldUnique.lean
+'Votes.Phase.Sparse.lone_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.new_lone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.lone_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteFieldGap.lean
+'Votes.Phase.Sparse.gap_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.gap_word_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.gap_mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteFieldPair.lean
+'Votes.Phase.Sparse.gap_pair_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.gap_pair_attain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.drop_pair_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteFieldPairMean.lean
+'Votes.Phase.Sparse.drop_pair_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.field_lone_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.drop_margin_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteFieldMoments.lean
+'Votes.Phase.Sparse.gap_product_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.lone_le_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.margin_from_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.margin_from_product_simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteFieldJump.lean
+'Votes.Phase.Sparse.caps_many' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.caps_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteFieldPin.lean
+'Votes.Phase.Sparse.height_pin' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteFieldRows.lean
+'Votes.Phase.Sparse.height_winner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.lid_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.height_clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteFieldOrdered.lean
+'Votes.Phase.Sparse.height_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.ordered_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteFieldAssemble.lean
+'Votes.Phase.Sparse.score_function' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.win_height_function' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.win_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteFieldCorrelation.lean
+'Votes.Phase.Sparse.peak_positive_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.margin_correlation' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteFieldMargin.lean
+'Votes.Phase.Sparse.margin_levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.height_gap_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.margin_strong' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.margin_simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteFieldTieCost.lean
+'Votes.Phase.Sparse.height_lone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.tie_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.field_tie_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteFieldSecond.lean
+'Votes.Phase.Sparse.field_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.margin_sparse_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteFieldSparse.lean
+'Votes.Phase.Sparse.margin_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.margin_sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.margin_from_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteFieldCrowd.lean
+'Votes.Phase.Sparse.crowd_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.crowd_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.lone_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.crowd_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteFieldSurvive.lean
+'Votes.Phase.Sparse.crowd_head' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.crowd_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.lone_sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteDilutePeak.lean
+'Votes.Phase.Sparse.dilute_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.dilute_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.dilute_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteDiluteStep.lean
+'Votes.Phase.Sparse.dilute_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.dilute_permute' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteDiluteAdvantage.lean
+'Votes.Phase.Sparse.dilute_symmetry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.dilute_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.dilute_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteDiluteDerivative.lean
+'Votes.Phase.Sparse.dilute_gain_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.dilute_gain_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteDiluteWeight.lean
+'Votes.Phase.Sparse.dilute_weight_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.dilute_weight_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.name_average_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteDiluteMinorant.lean
+'Votes.Phase.Sparse.curve_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.curve_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.curve_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteDiluteCredit.lean
+'Votes.Phase.Sparse.credit_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.credit_clean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.dilute_prefactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.name_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteDiluteCurve.lean
+'Votes.Phase.Sparse.credit_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.dilute_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.dilute_curve' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteDiluteIntegral.lean
+'Votes.Phase.Sparse.dilution_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.adjacent_iff_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteDiluteFinish.lean
+'Votes.Phase.Sparse.adjacent_sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.sparse_field_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.sparse_field_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteDiluteReduction.lean
+'Votes.Phase.Sparse.cutoff_from_bounded_fields' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VotePairExponent.lean
+'Votes.Phase.Sparse.half_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.two_mass_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VotePairHalf.lean
+'Votes.Phase.Sparse.half_no_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.second_from_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VotePairMargin.lean
+'Votes.Phase.Sparse.second_from_halves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.margin_twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteBridgePacked.lean
+'Votes.Phase.Sparse.recenter' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteBridgeDegree.lean
+'Votes.Phase.Sparse.Deg.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.Deg.vanishes' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteBridgePolynomial.lean
+'Votes.Phase.Sparse.Deg.moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.Deg.rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.Deg.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteBridgeInterpolation.lean
+'Votes.Phase.Sparse.Deg.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.Deg.on_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.Deg.grid_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteBridgeVariables.lean
+'Votes.Phase.Sparse.Deg.slack_var' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.grid_x' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.grid_z' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteBridgeGrid.lean
+'Votes.Phase.Sparse.grid_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.diff_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.diff_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.signed_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.core_of_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteBridgeTie.lean
+'Votes.Phase.Sparse.weak_of_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteBridgeDecision.lean
+'Votes.Phase.Sparse.response_and_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.uniform_ties' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.optimal_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.minimax_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.value_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.strict_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.optimal_at_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.optimal_above' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteBridgeTail.lean
+'Votes.Phase.Sparse.atom_as_integer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.short_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.atom_bound_from_100' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteBridgeMiddle.lean
+'Votes.Phase.Sparse.endpoint_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.middle_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteBridgeFive.lean
+'Votes.Phase.Sparse.tail_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.grow_atom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.five_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteBridgeFar.lean
+'Votes.Phase.Sparse.exp_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.exp_absorb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.rate_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.distant_atom' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteBridgeSmall.lean
+'Votes.Phase.Sparse.small_field_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteBridgeField.lean
+'Votes.Phase.Sparse.field_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.inverse_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.pair_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.adjacent_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.field_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.gap_scale_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteBridgeMargin.lean
+'Votes.Phase.Sparse.margin_anchor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.margin_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VoteBridgeRanges.lean
+'Votes.Phase.Sparse.target_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.all_fields' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking VotePaper.lean
+'Votes.Phase.Sparse.decision_from_checks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Votes.Phase.Sparse.paper' depends on axioms: [propext, Classical.choice, Quot.sound]

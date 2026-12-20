@@ -1,0 +1,8 @@
+row positive_coefficients coefficient_sum
+1 1 12
+2 6 432
+3 28 9600
+4 1 144
+5 104 135552
+6 104 159168
+7 104 175680

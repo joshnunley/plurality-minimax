@@ -1,0 +1,50 @@
+Sun Dec 20 18:20:37 EST 2026
+field_anchor.cpp: OK
+field_caps.cpp: OK
+margin.hpp: OK
+margin_cap.hpp: OK
+audit_records.py: OK
+convex_audit.py: OK
+field_bounds.py: OK
+incumbents.py: OK
+incumbents_audit.py: OK
+leaders.py: OK
+packed.py: OK
+packed_interface.py: OK
+tail_interface.py: OK
+thresholds.py: OK
+tie_bounds.py: OK
+verify.py: OK
+tie.sh: OK
+convex_audit.txt: OK
+field.txt: OK
+incumbents.txt: OK
+incumbents_audit.txt: OK
+packed.txt: OK
+packed_interface.txt: OK
+tail_interface.txt: OK
+thresholds.txt: OK
+tie.txt: OK
+Example only. n=5, i=1, h=1. Appended branch, k=r+2.
+5 432
+partialRow at r=0..11: [972000, 10915200, 65502000, 271013040, 882776160, 2433225600, 5926575600, 13119462000, 26909324640, 51854722560, 94854193200, 166012686000]
+FirstEntries through order 10, plus vanishing order 11: [972000, 9943200, 44643600, 106280640, 149047200, 128059200, 66614400, 19353600, 2419200, 0, 0, 0]
+5 195
+Example passed. Full replay requires verify.py without --example.
+3.12.11 (main, Jul 24 2025, 13:31:16) [GCC 14.2.0]
+g++ (SUSE Linux) 14.2.0
+Matched incumbents.txt (8 lines)
+Matched incumbents_audit.txt (5 lines)
+Matched convex_audit.txt (3 lines)
+Matched thresholds.txt (9 lines)
+Matched field.txt (60 lines)
+Matched tie.txt (117 lines)
+Matched packed.txt (96 lines)
+Matched packed_interface.txt (96 lines)
+Matched tail_interface.txt (30 lines)
+RecurrenceBounds: pair gaps, alpha limits, grid units and field endpoints match
+AnalyticalBounds: written estimates still required, including sparse fields
+IntegerChecks: 53,065,152 prefix entries, 6,445,645 tail thresholds
+These totals check coverage. They are not proofs of the inequalities.
+All computational checks passed. See VERIFY.md for the remaining written inputs.
+Sun Dec 20 18:27:57 EST 2026
